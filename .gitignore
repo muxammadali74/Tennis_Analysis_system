@@ -1,0 +1,8 @@
+training/tennis-ball-detection-6/
+yolo_inference.py
+yolov8x.pt
+models/best.pt
+models/keypoints_model.pth
+models/last.pt
+models/best_model.pth
+detect/output2/input_video.avi
